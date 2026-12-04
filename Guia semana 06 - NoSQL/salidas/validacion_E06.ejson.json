@@ -1,0 +1,480 @@
+{
+  "filas": [
+    {
+      "escenario": "control",
+      "reporte": "R01",
+      "coincide": true,
+      "esperado": [
+        {
+          "mes": "2026-09",
+          "sector": "alimentos",
+          "asesorias": {
+            "$numberInt": "1"
+          }
+        },
+        {
+          "mes": "2026-10",
+          "sector": "alimentos",
+          "asesorias": {
+            "$numberInt": "1"
+          }
+        },
+        {
+          "mes": "2026-10",
+          "sector": "economia_circular",
+          "asesorias": {
+            "$numberInt": "1"
+          }
+        },
+        {
+          "mes": "2026-10",
+          "sector": "tecnologia",
+          "asesorias": {
+            "$numberInt": "1"
+          }
+        }
+      ],
+      "obtenido": [
+        {
+          "asesorias": {
+            "$numberInt": "1"
+          },
+          "mes": "2026-09",
+          "sector": "alimentos"
+        },
+        {
+          "asesorias": {
+            "$numberInt": "1"
+          },
+          "mes": "2026-10",
+          "sector": "alimentos"
+        },
+        {
+          "asesorias": {
+            "$numberInt": "1"
+          },
+          "mes": "2026-10",
+          "sector": "economia_circular"
+        },
+        {
+          "asesorias": {
+            "$numberInt": "1"
+          },
+          "mes": "2026-10",
+          "sector": "tecnologia"
+        }
+      ]
+    },
+    {
+      "escenario": "control",
+      "reporte": "R02",
+      "coincide": true,
+      "esperado": [
+        {
+          "iniciativa_id": "CTL-I-A",
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "nombre": "Laboratorio Circular",
+          "coincidencia": true
+        },
+        {
+          "iniciativa_id": "CTL-I-B",
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "nombre": "Huerta Urbana",
+          "coincidencia": true
+        },
+        {
+          "iniciativa_id": "CTL-I-X",
+          "asesorias": {
+            "$numberInt": "1"
+          },
+          "nombre": "Sin coincidencia",
+          "coincidencia": false
+        }
+      ],
+      "obtenido": [
+        {
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "iniciativa_id": "CTL-I-A",
+          "nombre": "Laboratorio Circular",
+          "coincidencia": true
+        },
+        {
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "iniciativa_id": "CTL-I-B",
+          "nombre": "Huerta Urbana",
+          "coincidencia": true
+        },
+        {
+          "asesorias": {
+            "$numberInt": "1"
+          },
+          "iniciativa_id": "CTL-I-X",
+          "nombre": "Sin coincidencia",
+          "coincidencia": false
+        }
+      ]
+    },
+    {
+      "escenario": "control",
+      "reporte": "R03",
+      "coincide": true,
+      "esperado": [
+        {
+          "_id": "CTL-05",
+          "iniciativa_id": "CTL-I-B",
+          "fecha_programada": "2026-10-06T12:59:59.000Z",
+          "atraso_horas": {
+            "$numberDouble": "0.0002777777777777778"
+          }
+        }
+      ],
+      "obtenido": [
+        {
+          "_id": "CTL-05",
+          "iniciativa_id": "CTL-I-B",
+          "fecha_programada": {
+            "$date": {
+              "$numberLong": "1791291599000"
+            }
+          },
+          "atraso_horas": {
+            "$numberDouble": "0.0002777777777777778"
+          }
+        }
+      ]
+    },
+    {
+      "escenario": "control",
+      "reporte": "R04",
+      "coincide": true,
+      "esperado": [
+        {
+          "n_valida": {
+            "$numberInt": "2"
+          },
+          "total_minutos": {
+            "$numberInt": "90"
+          },
+          "promedio_minutos": {
+            "$numberInt": "45"
+          }
+        }
+      ],
+      "obtenido": [
+        {
+          "n_valida": {
+            "$numberInt": "2"
+          },
+          "total_minutos": {
+            "$numberInt": "90"
+          },
+          "promedio_minutos": {
+            "$numberInt": "45"
+          }
+        }
+      ]
+    },
+    {
+      "escenario": "ref",
+      "reporte": "R01",
+      "coincide": true,
+      "esperado": [
+        {
+          "mes": "2026-09",
+          "sector": "alimentos",
+          "asesorias": {
+            "$numberInt": "6"
+          }
+        },
+        {
+          "mes": "2026-09",
+          "sector": "economia_circular",
+          "asesorias": {
+            "$numberInt": "4"
+          }
+        },
+        {
+          "mes": "2026-09",
+          "sector": "tecnologia",
+          "asesorias": {
+            "$numberInt": "5"
+          }
+        }
+      ],
+      "obtenido": [
+        {
+          "asesorias": {
+            "$numberInt": "6"
+          },
+          "mes": "2026-09",
+          "sector": "alimentos"
+        },
+        {
+          "asesorias": {
+            "$numberInt": "4"
+          },
+          "mes": "2026-09",
+          "sector": "economia_circular"
+        },
+        {
+          "asesorias": {
+            "$numberInt": "5"
+          },
+          "mes": "2026-09",
+          "sector": "tecnologia"
+        }
+      ]
+    },
+    {
+      "escenario": "ref",
+      "reporte": "R02",
+      "coincide": true,
+      "esperado": [
+        {
+          "iniciativa_id": "INI-001",
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "nombre": "EcoEmpaque",
+          "coincidencia": true
+        },
+        {
+          "iniciativa_id": "INI-002",
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "nombre": "Sabores Locales",
+          "coincidencia": true
+        },
+        {
+          "iniciativa_id": "INI-003",
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "nombre": "Turno Ágil",
+          "coincidencia": true
+        },
+        {
+          "iniciativa_id": "INI-004",
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "nombre": "ReUso Taller",
+          "coincidencia": true
+        },
+        {
+          "iniciativa_id": "INI-005",
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "nombre": "Cocina Cercana",
+          "coincidencia": true
+        }
+      ],
+      "obtenido": [
+        {
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "iniciativa_id": "INI-001",
+          "nombre": "EcoEmpaque",
+          "coincidencia": true
+        },
+        {
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "iniciativa_id": "INI-002",
+          "nombre": "Sabores Locales",
+          "coincidencia": true
+        },
+        {
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "iniciativa_id": "INI-003",
+          "nombre": "Turno Ágil",
+          "coincidencia": true
+        },
+        {
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "iniciativa_id": "INI-004",
+          "nombre": "ReUso Taller",
+          "coincidencia": true
+        },
+        {
+          "asesorias": {
+            "$numberInt": "2"
+          },
+          "iniciativa_id": "INI-005",
+          "nombre": "Cocina Cercana",
+          "coincidencia": true
+        }
+      ]
+    },
+    {
+      "escenario": "ref",
+      "reporte": "R03",
+      "coincide": true,
+      "esperado": [
+        {
+          "_id": "ASE-016",
+          "iniciativa_id": "INI-001",
+          "fecha_programada": "2026-10-01T13:00:00.000Z",
+          "atraso_horas": {
+            "$numberInt": "120"
+          }
+        },
+        {
+          "_id": "ASE-017",
+          "iniciativa_id": "INI-002",
+          "fecha_programada": "2026-10-02T13:00:00.000Z",
+          "atraso_horas": {
+            "$numberInt": "96"
+          }
+        },
+        {
+          "_id": "ASE-018",
+          "iniciativa_id": "INI-003",
+          "fecha_programada": "2026-10-03T13:00:00.000Z",
+          "atraso_horas": {
+            "$numberInt": "72"
+          }
+        },
+        {
+          "_id": "ASE-019",
+          "iniciativa_id": "INI-004",
+          "fecha_programada": "2026-10-04T13:00:00.000Z",
+          "atraso_horas": {
+            "$numberInt": "48"
+          }
+        },
+        {
+          "_id": "ASE-020",
+          "iniciativa_id": "INI-005",
+          "fecha_programada": "2026-10-05T13:00:00.000Z",
+          "atraso_horas": {
+            "$numberInt": "24"
+          }
+        }
+      ],
+      "obtenido": [
+        {
+          "_id": "ASE-016",
+          "iniciativa_id": "INI-001",
+          "fecha_programada": {
+            "$date": {
+              "$numberLong": "1790859600000"
+            }
+          },
+          "atraso_horas": {
+            "$numberInt": "120"
+          }
+        },
+        {
+          "_id": "ASE-017",
+          "iniciativa_id": "INI-002",
+          "fecha_programada": {
+            "$date": {
+              "$numberLong": "1790946000000"
+            }
+          },
+          "atraso_horas": {
+            "$numberInt": "96"
+          }
+        },
+        {
+          "_id": "ASE-018",
+          "iniciativa_id": "INI-003",
+          "fecha_programada": {
+            "$date": {
+              "$numberLong": "1791032400000"
+            }
+          },
+          "atraso_horas": {
+            "$numberInt": "72"
+          }
+        },
+        {
+          "_id": "ASE-019",
+          "iniciativa_id": "INI-004",
+          "fecha_programada": {
+            "$date": {
+              "$numberLong": "1791118800000"
+            }
+          },
+          "atraso_horas": {
+            "$numberInt": "48"
+          }
+        },
+        {
+          "_id": "ASE-020",
+          "iniciativa_id": "INI-005",
+          "fecha_programada": {
+            "$date": {
+              "$numberLong": "1791205200000"
+            }
+          },
+          "atraso_horas": {
+            "$numberInt": "24"
+          }
+        }
+      ]
+    },
+    {
+      "escenario": "ref",
+      "reporte": "R04",
+      "coincide": true,
+      "esperado": [
+        {
+          "n_valida": {
+            "$numberInt": "14"
+          },
+          "total_minutos": {
+            "$numberInt": "615"
+          },
+          "promedio_minutos": {
+            "$numberDouble": "43.92857142857143"
+          }
+        }
+      ],
+      "obtenido": [
+        {
+          "n_valida": {
+            "$numberInt": "14"
+          },
+          "total_minutos": {
+            "$numberInt": "615"
+          },
+          "promedio_minutos": {
+            "$numberDouble": "43.92857142857143"
+          }
+        }
+      ]
+    }
+  ],
+  "regresion": true,
+  "antes": [
+    {
+      "_id": "CTL-05"
+    },
+    {
+      "_id": "CTL-06"
+    }
+  ],
+  "despues": [
+    {
+      "_id": "CTL-05"
+    }
+  ]
+}

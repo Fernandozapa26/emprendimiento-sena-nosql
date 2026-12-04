@@ -1,0 +1,104 @@
+{
+  "contexto": {
+    "inicio": {
+      "$date": {
+        "$numberLong": "1788238800000"
+      }
+    },
+    "corte": {
+      "$date": {
+        "$numberLong": "1791291600000"
+      }
+    },
+    "zona": "America/Bogota",
+    "escenario": "control",
+    "dataset": "S06_UE_CONTROL",
+    "asesorias": "s06_control_asesorias",
+    "iniciativas": "s06_control_iniciativas"
+  },
+  "resultados": {
+    "R01": [
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-09",
+        "sector": "alimentos"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-10",
+        "sector": "alimentos"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-10",
+        "sector": "economia_circular"
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "mes": "2026-10",
+        "sector": "tecnologia"
+      }
+    ],
+    "R02": [
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "CTL-I-A",
+        "nombre": "Laboratorio Circular",
+        "coincidencia": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "2"
+        },
+        "iniciativa_id": "CTL-I-B",
+        "nombre": "Huerta Urbana",
+        "coincidencia": true
+      },
+      {
+        "asesorias": {
+          "$numberInt": "1"
+        },
+        "iniciativa_id": "CTL-I-X",
+        "nombre": "Sin coincidencia",
+        "coincidencia": false
+      }
+    ],
+    "R03": [
+      {
+        "_id": "CTL-05",
+        "iniciativa_id": "CTL-I-B",
+        "fecha_programada": {
+          "$date": {
+            "$numberLong": "1791291599000"
+          }
+        },
+        "atraso_horas": {
+          "$numberDouble": "0.0002777777777777778"
+        }
+      }
+    ],
+    "R04": [
+      {
+        "n_valida": {
+          "$numberInt": "2"
+        },
+        "total_minutos": {
+          "$numberInt": "90"
+        },
+        "promedio_minutos": {
+          "$numberInt": "45"
+        }
+      }
+    ]
+  }
+}
