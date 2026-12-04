@@ -1,0 +1,1390 @@
+{
+  "resumen": {
+    "corrida": "B_multikey_forzado",
+    "modo": "forzado",
+    "hint": "ix_temas",
+    "plan": "SORT / PROJECTION_SIMPLE / FETCH / IXSCAN",
+    "indices": "ix_temas",
+    "devueltos": {
+      "$numberInt": "124"
+    },
+    "documentos": {
+      "$numberInt": "124"
+    },
+    "claves": {
+      "$numberInt": "124"
+    },
+    "milisegundos": {
+      "$numberInt": "1"
+    },
+    "coincide": true
+  },
+  "plan": {
+    "explainVersion": "1",
+    "queryPlanner": {
+      "namespace": "emprendimiento_sena_s07.s07_carga_asesorias",
+      "parsedQuery": {
+        "$and": [
+          {
+            "dataset": {
+              "$eq": "S07_UE_EMULADA"
+            }
+          },
+          {
+            "temas": {
+              "$eq": "flujo_de_caja"
+            }
+          }
+        ]
+      },
+      "indexFilterSet": false,
+      "queryHash": "24395F7D",
+      "planCacheShapeHash": "24395F7D",
+      "planCacheKey": "90691439",
+      "optimizationTimeMillis": {
+        "$numberInt": "0"
+      },
+      "maxIndexedOrSolutionsReached": false,
+      "maxIndexedAndSolutionsReached": false,
+      "maxScansToExplodeReached": false,
+      "prunedSimilarIndexes": false,
+      "winningPlan": {
+        "isCached": false,
+        "stage": "SORT",
+        "sortPattern": {
+          "_id": {
+            "$numberInt": "1"
+          }
+        },
+        "memLimit": {
+          "$numberInt": "104857600"
+        },
+        "type": "simple",
+        "inputStage": {
+          "stage": "PROJECTION_SIMPLE",
+          "transformBy": {
+            "_id": {
+              "$numberInt": "1"
+            },
+            "iniciativa_id": {
+              "$numberInt": "1"
+            },
+            "temas": {
+              "$numberInt": "1"
+            }
+          },
+          "inputStage": {
+            "stage": "FETCH",
+            "filter": {
+              "dataset": {
+                "$eq": "S07_UE_EMULADA"
+              }
+            },
+            "inputStage": {
+              "stage": "IXSCAN",
+              "keyPattern": {
+                "temas": {
+                  "$numberInt": "1"
+                }
+              },
+              "indexName": "ix_temas",
+              "isMultiKey": true,
+              "multiKeyPaths": {
+                "temas": [
+                  "temas"
+                ]
+              },
+              "isUnique": false,
+              "isSparse": false,
+              "isPartial": false,
+              "indexVersion": {
+                "$numberInt": "2"
+              },
+              "direction": "forward",
+              "indexBounds": {
+                "temas": [
+                  "[\"flujo_de_caja\", \"flujo_de_caja\"]"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "rejectedPlans": []
+    },
+    "executionStats": {
+      "executionSuccess": true,
+      "nReturned": {
+        "$numberInt": "124"
+      },
+      "executionTimeMillis": {
+        "$numberInt": "1"
+      },
+      "totalKeysExamined": {
+        "$numberInt": "124"
+      },
+      "totalDocsExamined": {
+        "$numberInt": "124"
+      },
+      "executionStages": {
+        "isCached": false,
+        "stage": "SORT",
+        "nReturned": {
+          "$numberInt": "124"
+        },
+        "executionTimeMillisEstimate": {
+          "$numberInt": "0"
+        },
+        "works": {
+          "$numberInt": "250"
+        },
+        "advanced": {
+          "$numberInt": "124"
+        },
+        "needTime": {
+          "$numberInt": "125"
+        },
+        "needYield": {
+          "$numberInt": "0"
+        },
+        "saveState": {
+          "$numberInt": "0"
+        },
+        "restoreState": {
+          "$numberInt": "0"
+        },
+        "isEOF": {
+          "$numberInt": "1"
+        },
+        "sortPattern": {
+          "_id": {
+            "$numberInt": "1"
+          }
+        },
+        "memLimit": {
+          "$numberInt": "104857600"
+        },
+        "type": "simple",
+        "totalDataSizeSorted": {
+          "$numberInt": "17112"
+        },
+        "usedDisk": false,
+        "spills": {
+          "$numberInt": "0"
+        },
+        "spilledDataStorageSize": {
+          "$numberInt": "0"
+        },
+        "inputStage": {
+          "stage": "PROJECTION_SIMPLE",
+          "nReturned": {
+            "$numberInt": "124"
+          },
+          "executionTimeMillisEstimate": {
+            "$numberInt": "0"
+          },
+          "works": {
+            "$numberInt": "125"
+          },
+          "advanced": {
+            "$numberInt": "124"
+          },
+          "needTime": {
+            "$numberInt": "0"
+          },
+          "needYield": {
+            "$numberInt": "0"
+          },
+          "saveState": {
+            "$numberInt": "0"
+          },
+          "restoreState": {
+            "$numberInt": "0"
+          },
+          "isEOF": {
+            "$numberInt": "1"
+          },
+          "transformBy": {
+            "_id": {
+              "$numberInt": "1"
+            },
+            "iniciativa_id": {
+              "$numberInt": "1"
+            },
+            "temas": {
+              "$numberInt": "1"
+            }
+          },
+          "inputStage": {
+            "stage": "FETCH",
+            "filter": {
+              "dataset": {
+                "$eq": "S07_UE_EMULADA"
+              }
+            },
+            "nReturned": {
+              "$numberInt": "124"
+            },
+            "executionTimeMillisEstimate": {
+              "$numberInt": "0"
+            },
+            "works": {
+              "$numberInt": "125"
+            },
+            "advanced": {
+              "$numberInt": "124"
+            },
+            "needTime": {
+              "$numberInt": "0"
+            },
+            "needYield": {
+              "$numberInt": "0"
+            },
+            "saveState": {
+              "$numberInt": "0"
+            },
+            "restoreState": {
+              "$numberInt": "0"
+            },
+            "isEOF": {
+              "$numberInt": "1"
+            },
+            "docsExamined": {
+              "$numberInt": "124"
+            },
+            "alreadyHasObj": {
+              "$numberInt": "0"
+            },
+            "inputStage": {
+              "stage": "IXSCAN",
+              "nReturned": {
+                "$numberInt": "124"
+              },
+              "executionTimeMillisEstimate": {
+                "$numberInt": "0"
+              },
+              "works": {
+                "$numberInt": "125"
+              },
+              "advanced": {
+                "$numberInt": "124"
+              },
+              "needTime": {
+                "$numberInt": "0"
+              },
+              "needYield": {
+                "$numberInt": "0"
+              },
+              "saveState": {
+                "$numberInt": "0"
+              },
+              "restoreState": {
+                "$numberInt": "0"
+              },
+              "isEOF": {
+                "$numberInt": "1"
+              },
+              "keyPattern": {
+                "temas": {
+                  "$numberInt": "1"
+                }
+              },
+              "indexName": "ix_temas",
+              "isMultiKey": true,
+              "multiKeyPaths": {
+                "temas": [
+                  "temas"
+                ]
+              },
+              "isUnique": false,
+              "isSparse": false,
+              "isPartial": false,
+              "indexVersion": {
+                "$numberInt": "2"
+              },
+              "direction": "forward",
+              "indexBounds": {
+                "temas": [
+                  "[\"flujo_de_caja\", \"flujo_de_caja\"]"
+                ]
+              },
+              "keysExamined": {
+                "$numberInt": "124"
+              },
+              "seeks": {
+                "$numberInt": "1"
+              },
+              "dupsTested": {
+                "$numberInt": "124"
+              },
+              "dupsDropped": {
+                "$numberInt": "0"
+              }
+            }
+          }
+        }
+      }
+    },
+    "queryShapeHash": "F7155B5A2AAD6158EDC0F29AC1A2A7100EFD2A9031E908A58851A8794F213B41",
+    "command": {
+      "find": "s07_carga_asesorias",
+      "filter": {
+        "dataset": "S07_UE_EMULADA",
+        "temas": "flujo_de_caja"
+      },
+      "sort": {
+        "_id": {
+          "$numberInt": "1"
+        }
+      },
+      "projection": {
+        "_id": {
+          "$numberInt": "1"
+        },
+        "iniciativa_id": {
+          "$numberInt": "1"
+        },
+        "temas": {
+          "$numberInt": "1"
+        }
+      },
+      "hint": "ix_temas",
+      "$db": "emprendimiento_sena_s07"
+    },
+    "serverInfo": {
+      "host": "Fernandozapa26",
+      "port": {
+        "$numberInt": "27017"
+      },
+      "version": "8.0.11",
+      "gitVersion": "bed99f699da6cb2b74262aa6d473446c41476643"
+    },
+    "serverParameters": {
+      "internalQueryFacetBufferSizeBytes": {
+        "$numberInt": "104857600"
+      },
+      "internalQueryFacetMaxOutputDocSizeBytes": {
+        "$numberInt": "104857600"
+      },
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": {
+        "$numberInt": "104857600"
+      },
+      "internalDocumentSourceGroupMaxMemoryBytes": {
+        "$numberInt": "104857600"
+      },
+      "internalQueryMaxBlockingSortMemoryUsageBytes": {
+        "$numberInt": "104857600"
+      },
+      "internalQueryProhibitBlockingMergeOnMongoS": {
+        "$numberInt": "0"
+      },
+      "internalQueryMaxAddToSetBytes": {
+        "$numberInt": "104857600"
+      },
+      "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": {
+        "$numberInt": "104857600"
+      },
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": {
+        "$numberInt": "1"
+      }
+    },
+    "ok": {
+      "$numberInt": "1"
+    }
+  },
+  "datos": [
+    {
+      "_id": "BEN-00000",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00097",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00194",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00291",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00388",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00485",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00582",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00679",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00776",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00873",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-00970",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01067",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01164",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01261",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01358",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01455",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01552",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01649",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01746",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01843",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-01940",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02037",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02134",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02231",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02328",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02425",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02522",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02619",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02716",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02813",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-02910",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03007",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03104",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03201",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03298",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03395",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03492",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03589",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03686",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03783",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03880",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-03977",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04074",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04171",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04268",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04365",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04462",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04559",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04656",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04753",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04850",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-04947",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05044",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05141",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05238",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05335",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05432",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05529",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05626",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05723",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05820",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-05917",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06014",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06111",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06208",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06305",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06402",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06499",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06596",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06693",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06790",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06887",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-06984",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07081",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07178",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07275",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07372",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07469",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07566",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07663",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07760",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07857",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-07954",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08051",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08148",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08245",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08342",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08439",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08536",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08633",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08730",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08827",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-08924",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09021",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09118",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09215",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09312",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09409",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09506",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09603",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09700",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09797",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09894",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-09991",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10088",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10185",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10282",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10379",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10476",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10573",
+      "iniciativa_id": "INI-014",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10670",
+      "iniciativa_id": "INI-006",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10767",
+      "iniciativa_id": "INI-013",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10864",
+      "iniciativa_id": "INI-005",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-10961",
+      "iniciativa_id": "INI-012",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11058",
+      "iniciativa_id": "INI-004",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11155",
+      "iniciativa_id": "INI-011",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11252",
+      "iniciativa_id": "INI-003",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11349",
+      "iniciativa_id": "INI-010",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11446",
+      "iniciativa_id": "INI-002",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11543",
+      "iniciativa_id": "INI-009",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11640",
+      "iniciativa_id": "INI-001",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11737",
+      "iniciativa_id": "INI-008",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11834",
+      "iniciativa_id": "INI-015",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    },
+    {
+      "_id": "BEN-11931",
+      "iniciativa_id": "INI-007",
+      "temas": [
+        "modelo_negocio",
+        "flujo_de_caja"
+      ]
+    }
+  ]
+}

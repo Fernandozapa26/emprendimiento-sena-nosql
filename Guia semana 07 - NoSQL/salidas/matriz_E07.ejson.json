@@ -1,0 +1,190 @@
+[
+  {
+    "corrida": "A_antes_libre",
+    "modo": "libre",
+    "hint": null,
+    "plan": "SORT / PROJECTION_SIMPLE / COLLSCAN",
+    "indices": "",
+    "devueltos": {
+      "$numberInt": "194"
+    },
+    "documentos": {
+      "$numberInt": "12000"
+    },
+    "claves": {
+      "$numberInt": "0"
+    },
+    "milisegundos": {
+      "$numberInt": "7"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "B_antes_libre",
+    "modo": "libre",
+    "hint": null,
+    "plan": "PROJECTION_SIMPLE / FETCH / IXSCAN",
+    "indices": "_id_",
+    "devueltos": {
+      "$numberInt": "124"
+    },
+    "documentos": {
+      "$numberInt": "12000"
+    },
+    "claves": {
+      "$numberInt": "12000"
+    },
+    "milisegundos": {
+      "$numberInt": "14"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "A_antes_natural",
+    "modo": "forzado",
+    "hint": {
+      "$natural": {
+        "$numberInt": "1"
+      }
+    },
+    "plan": "SORT / PROJECTION_SIMPLE / COLLSCAN",
+    "indices": "",
+    "devueltos": {
+      "$numberInt": "194"
+    },
+    "documentos": {
+      "$numberInt": "12000"
+    },
+    "claves": {
+      "$numberInt": "0"
+    },
+    "milisegundos": {
+      "$numberInt": "7"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "B_antes_natural",
+    "modo": "forzado",
+    "hint": {
+      "$natural": {
+        "$numberInt": "1"
+      }
+    },
+    "plan": "SORT / PROJECTION_SIMPLE / COLLSCAN",
+    "indices": "",
+    "devueltos": {
+      "$numberInt": "124"
+    },
+    "documentos": {
+      "$numberInt": "12000"
+    },
+    "claves": {
+      "$numberInt": "0"
+    },
+    "milisegundos": {
+      "$numberInt": "7"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "A_despues_libre",
+    "modo": "libre",
+    "hint": null,
+    "plan": "PROJECTION_SIMPLE / FETCH / IXSCAN",
+    "indices": "ix_agenda",
+    "devueltos": {
+      "$numberInt": "194"
+    },
+    "documentos": {
+      "$numberInt": "194"
+    },
+    "claves": {
+      "$numberInt": "194"
+    },
+    "milisegundos": {
+      "$numberInt": "1"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "A_simple_forzado",
+    "modo": "forzado",
+    "hint": "ix_fecha",
+    "plan": "SORT / PROJECTION_SIMPLE / FETCH / IXSCAN",
+    "indices": "ix_fecha",
+    "devueltos": {
+      "$numberInt": "194"
+    },
+    "documentos": {
+      "$numberInt": "768"
+    },
+    "claves": {
+      "$numberInt": "768"
+    },
+    "milisegundos": {
+      "$numberInt": "1"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "A_compuesto_forzado",
+    "modo": "forzado",
+    "hint": "ix_agenda",
+    "plan": "PROJECTION_SIMPLE / FETCH / IXSCAN",
+    "indices": "ix_agenda",
+    "devueltos": {
+      "$numberInt": "194"
+    },
+    "documentos": {
+      "$numberInt": "194"
+    },
+    "claves": {
+      "$numberInt": "194"
+    },
+    "milisegundos": {
+      "$numberInt": "0"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "B_despues_libre",
+    "modo": "libre",
+    "hint": null,
+    "plan": "SORT / PROJECTION_SIMPLE / FETCH / IXSCAN",
+    "indices": "ix_temas",
+    "devueltos": {
+      "$numberInt": "124"
+    },
+    "documentos": {
+      "$numberInt": "124"
+    },
+    "claves": {
+      "$numberInt": "124"
+    },
+    "milisegundos": {
+      "$numberInt": "2"
+    },
+    "coincide": true
+  },
+  {
+    "corrida": "B_multikey_forzado",
+    "modo": "forzado",
+    "hint": "ix_temas",
+    "plan": "SORT / PROJECTION_SIMPLE / FETCH / IXSCAN",
+    "indices": "ix_temas",
+    "devueltos": {
+      "$numberInt": "124"
+    },
+    "documentos": {
+      "$numberInt": "124"
+    },
+    "claves": {
+      "$numberInt": "124"
+    },
+    "milisegundos": {
+      "$numberInt": "1"
+    },
+    "coincide": true
+  }
+]

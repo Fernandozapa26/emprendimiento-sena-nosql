@@ -1,0 +1,144 @@
+{
+  "contexto": {
+    "inicio": {
+      "$date": {
+        "$numberLong": "1788238800000"
+      }
+    },
+    "corte": {
+      "$date": {
+        "$numberLong": "1791291600000"
+      }
+    },
+    "zona": "America/Bogota",
+    "escenario": "ref",
+    "dataset": "S06_UE_REF",
+    "asesorias": "s06_ref_asesorias",
+    "iniciativas": "s06_ref_iniciativas"
+  },
+  "esperado": [
+    {
+      "_id": "ASE-016",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1790859600000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "120"
+      }
+    },
+    {
+      "_id": "ASE-017",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1790946000000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "96"
+      }
+    },
+    {
+      "_id": "ASE-018",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1791032400000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "72"
+      }
+    },
+    {
+      "_id": "ASE-019",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1791118800000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "48"
+      }
+    },
+    {
+      "_id": "ASE-020",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1791205200000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "24"
+      }
+    }
+  ],
+  "obtenido": [
+    {
+      "_id": "ASE-016",
+      "iniciativa_id": "INI-001",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1790859600000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "120"
+      }
+    },
+    {
+      "_id": "ASE-017",
+      "iniciativa_id": "INI-002",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1790946000000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "96"
+      }
+    },
+    {
+      "_id": "ASE-018",
+      "iniciativa_id": "INI-003",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1791032400000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "72"
+      }
+    },
+    {
+      "_id": "ASE-019",
+      "iniciativa_id": "INI-004",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1791118800000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "48"
+      }
+    },
+    {
+      "_id": "ASE-020",
+      "iniciativa_id": "INI-005",
+      "fecha_programada": {
+        "$date": {
+          "$numberLong": "1791205200000"
+        }
+      },
+      "atraso_horas": {
+        "$numberInt": "24"
+      }
+    }
+  ],
+  "coincide": true
+}
