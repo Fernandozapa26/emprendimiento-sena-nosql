@@ -1,0 +1,50 @@
+{
+  "defectuoso": {
+    "antes": {
+      "_id": "DEMO-d3436597f6f84319932dd4b6e9eaac33",
+      "estado": "disponible"
+    },
+    "solicitudes": [
+      {
+        "solicitante": 1,
+        "estado_leido": "disponible",
+        "modificados": 1
+      },
+      {
+        "solicitante": 2,
+        "estado_leido": "disponible",
+        "modificados": 1
+      }
+    ],
+    "confirmaciones": 2,
+    "despues": {
+      "_id": "DEMO-d3436597f6f84319932dd4b6e9eaac33",
+      "estado": "reservado",
+      "ganador": 2
+    }
+  },
+  "corregido": {
+    "antes": {
+      "_id": "DEMO-fd285b18c7f64343aa6b7a9a80051a23",
+      "estado": "disponible"
+    },
+    "solicitudes": [
+      {
+        "solicitante": 1,
+        "estado_leido": "disponible",
+        "modificados": 1
+      },
+      {
+        "solicitante": 2,
+        "estado_leido": "disponible",
+        "modificados": 0
+      }
+    ],
+    "confirmaciones": 1,
+    "despues": {
+      "_id": "DEMO-fd285b18c7f64343aa6b7a9a80051a23",
+      "estado": "reservado",
+      "ganador": 1
+    }
+  }
+}
